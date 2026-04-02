@@ -6,9 +6,13 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          Results-driven DevSecOps & AWS Engineer with 5+ years of experience
+          designing secure, scalable, and well-architected cloud infrastructure
+          across AWS environments. I specialize in Infrastructure as Code
+          (Terraform, CDK), Kubernetes orchestration, CI/CD automation, cloud
+          security, and SRE practices. Proven record of reducing cloud costs,
+          improving deployment velocity, and maintaining &gt;99.9% availability
+          across enterprise-scale distributed systems.
         </p>
       </div>
     </div>

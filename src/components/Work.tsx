@@ -53,23 +53,90 @@ const Work = () => {
           My <span>Work</span>
         </h2>
         <div className="work-flex">
-          {[...Array(6)].map((_value, index) => (
-            <div className="work-box" key={index}>
-              <div className="work-info">
-                <div className="work-title">
-                  <h3>0{index + 1}</h3>
-
-                  <div>
-                    <h4>Project Name</h4>
-                    <p>Category</p>
-                  </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>01</h3>
+                <div>
+                  <h4>Dashboard Earth</h4>
+                  <p>Cloud Infrastructure</p>
                 </div>
-                <h4>Tools and features</h4>
-                <p>Javascript, TypeScript, React, Threejs</p>
               </div>
-              <WorkImage image="/images/placeholder.webp" alt="" />
+              <h4>Tools and features</h4>
+              <p>GitHub Actions, AWS CodePipeline, dbt, Lightdash, Terraform</p>
             </div>
-          ))}
+            <WorkImage image="/images/project-dashboard-earth.png" alt="Dashboard Earth" link="https://www.dashboard.earth/" />
+          </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>02</h3>
+                <div>
+                  <h4>High Rewards</h4>
+                  <p>AWS Infrastructure</p>
+                </div>
+              </div>
+              <h4>Tools and features</h4>
+              <p>EC2, RDS, VPC, ALB, Auto Scaling, Terraform, CloudWatch</p>
+            </div>
+            <WorkImage image="/images/project-high-reward.png" alt="High Rewards" link="https://highrewardsapp.com/" />
+          </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>03</h3>
+                <div>
+                  <h4>Touch Tight</h4>
+                  <p>CI/CD & Automation</p>
+                </div>
+              </div>
+              <h4>Tools and features</h4>
+              <p>GitHub Actions, AWS CodePipeline, Bash/Shell, Lightdash</p>
+            </div>
+            <WorkImage image="/images/project-touch-tight.png" alt="Touch Tight" link="https://www.touchtight.com/" />
+          </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>04</h3>
+                <div>
+                  <h4>Derm To Door</h4>
+                  <p>Healthcare Platform</p>
+                </div>
+              </div>
+              <h4>Tools and features</h4>
+              <p>AWS EC2, RDS, S3, CloudFront, WAF, CI/CD, Terraform</p>
+            </div>
+            <WorkImage image="/images/project-dermtodoor.png" alt="Derm To Door" link="https://dermtodoor.app/" />
+          </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>05</h3>
+                <div>
+                  <h4>AWS Security Posture</h4>
+                  <p>Cloud Security</p>
+                </div>
+              </div>
+              <h4>Tools and features</h4>
+              <p>Security Hub, Inspector, IAM, S3, RDS, EBS Encryption</p>
+            </div>
+            <WorkImage image="/images/project-aws-security.svg" alt="AWS Security" />
+          </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>06</h3>
+                <div>
+                  <h4>EKS Microservices</h4>
+                  <p>Container Orchestration</p>
+                </div>
+              </div>
+              <h4>Tools and features</h4>
+              <p>Kubernetes, Helm Charts, EKS, ELK Stack, GitLab CI/CD</p>
+            </div>
+            <WorkImage image="/images/project-eks-microservices.svg" alt="EKS Microservices" />
+          </div>
         </div>
       </div>
     </div>
